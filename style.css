@@ -1,0 +1,28 @@
+:root{--bg:#f3f5fb;--card:#fff;--ink:#1d2440;--denim:#34508f;--mark:#ffd23f;--pink:#c93673;--line:#cdd4ea}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141829;--card:#1f2540;--ink:#eef0fb;--denim:#6f8fda;--pink:#f06aa4;--line:#38416a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,sans-serif}
+header{padding:24px 5% 0;border-bottom:4px solid var(--denim)}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.15;margin:.4em 0}
+h1{font-size:2.6rem}header p{margin:0 0 16px}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{border-radius:10px 10px 0 0;background:transparent;color:var(--ink)}
+nav button.on{background:var(--denim);color:#fff}
+main{padding:20px 5% 60px}
+button,input,select{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{cursor:pointer;font-weight:600}
+.main{background:var(--mark);color:#1d2440;border-color:var(--mark)}
+:focus-visible{outline:3px solid var(--pink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:28px 28px 10px 10px;padding:12px;text-align:center}
+.tag::before{content:"";display:block;width:12px;height:12px;border:2px solid var(--denim);border-radius:50%;margin:0 auto 8px}
+img{width:100%;height:160px;object-fit:contain;background:#fff;border-radius:8px}
+.tag button{padding:4px 10px;margin:2px}
+.look{display:flex;gap:8px;overflow-x:auto}
+.look figure{margin:0;width:130px;flex:none;text-align:center;font-size:.85rem}
+.look img{height:130px}
+.day{background:var(--card);border-left:6px solid var(--denim);padding:12px;margin-bottom:14px;border-radius:8px}
+.swatch{width:90px;height:90px;border-radius:50%;border:4px solid var(--card);box-shadow:0 0 0 1px var(--line);display:inline-block}
+.dot{width:30px;height:30px;border-radius:50%;display:inline-block}
+dialog{background:var(--bg);color:var(--ink);border:2px solid var(--denim);border-radius:14px;max-width:640px;width:92%}
